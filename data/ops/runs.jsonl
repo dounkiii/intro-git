@@ -258,3 +258,4 @@
 {"workflow": "daily-generate", "status": "success", "ts": "2026-12-21T00:06:02+00:00", "run_url": "https://github.com/dounkiii/intro-git/actions/runs/50697775641", "anomalies": [], "notes": []}
 {"workflow": "daily-scout", "status": "success", "ts": "2026-12-22T01:58:15+00:00", "run_url": "https://github.com/dounkiii/intro-git/actions/runs/50949432139", "anomalies": [], "notes": []}
 {"workflow": "daily-generate", "status": "success", "ts": "2026-12-22T08:04:46+00:00", "run_url": "https://github.com/dounkiii/intro-git/actions/runs/50954000748", "anomalies": ["rate_limited"], "notes": ["rate_limited: 無料枠の上限。scout.research_limit を下げるか min_interval_seconds を上げる"]}
+{"workflow": "daily-scout", "status": "success", "ts": "2026-12-23T00:11:36+00:00", "run_url": "https://github.com/dounkiii/intro-git/actions/runs/51205396138", "anomalies": [], "notes": []}
